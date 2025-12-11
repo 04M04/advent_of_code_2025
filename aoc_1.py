@@ -5,9 +5,12 @@
 # dependencies = []
 # ///
 
+import os
+
+aoc_nr = os.path.basename(__file__).split("_")[1].split(".")[0]
 print("code start ....")
 
-with open("input_1.txt", encoding='utf-8') as file:
+with open(f"input_{aoc_nr}.txt", encoding='utf-8') as file:
     my_data = file.read()
     zero_count = 0
     position = 50
